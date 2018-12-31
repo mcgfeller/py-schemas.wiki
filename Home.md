@@ -20,7 +20,7 @@ Python typing only allows declaration of uniform value types for dictionaries (i
 
 # Approach
 
-Have a Python Special Interest Group (SIG) like [DB SIG](https://www.python.org/community/sigs/current/db-sig/). (Known schemas)[https://github.com/mcgfeller/py-schemas/wiki/Some-existing-Schema-solutions] are candidates to participate. 
+Have a Python Special Interest Group (SIG) like [DB SIG](https://www.python.org/community/sigs/current/db-sig/). [Known Schema solutions](https://github.com/mcgfeller/py-schemas/wiki/Some-existing-Schema-solutions) are candidates to participate. 
 
 
 
