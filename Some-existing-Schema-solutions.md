@@ -1,5 +1,3 @@
-# Some existing Schema Solutions
-
 My own list, from https://ict.swisscom.ch/2017/12/python-schema/ - all interpretations are mine. 
 
 Name | Framework | Main Purpose | Formats | Validation | Un/Serialization | Object recreation | Comments
