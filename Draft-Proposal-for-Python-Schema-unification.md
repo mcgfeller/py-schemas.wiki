@@ -1,5 +1,5 @@
 # py-schemas
-Draft Proposal for Python Schema unification
+
 
 This is a working document to propose a unfication of Schemas used in Python. 
 
