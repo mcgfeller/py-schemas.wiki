@@ -8,7 +8,7 @@ Some of the following Use Cases may be amenable to interoperability by defining 
 * Schema defined as a dictionary
 * Schema defined as a Schema object
 
-# Use Case: Using a Schema to transform an object
+# Use Case: Transform an object
 
 An object can be transformed from an internal to one or more external representations. 
 
@@ -19,9 +19,9 @@ An object can be transformed from an internal to one or more external representa
 * Marshmallow: To and from Python dicts, JSON
 * Graphene: To and from GraphQL 
 
-# Use Case: Validation
+# Use Case: Validate an object
 
-An object in internal form can be dynamically validated to conform to a schema. 
+An object in _internal form_ can be dynamically validated to conform to a schema. Note: Validating an external representation is the _Transform an object_ Use Case. 
 
 # Use Case: Form Generation and Validation
 
@@ -29,7 +29,7 @@ An object in internal form can be dynamically validated to conform to a schema.
 
 * Django Models: HTML forms
 
-# Use Case: 
+
 
 
 
