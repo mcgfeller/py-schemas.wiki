@@ -8,7 +8,7 @@ Some of the following Use Cases may be amenable to interoperability by defining 
 * Schema defined as a dictionary
 * Schema defined as a Schema object
 
-# Use Case: Attache a Schema to an object 
+# Use Case: Attach a Schema to an object 
 
 ## Common solutions
 * Schema is nested in the class (as class attribute, class method returing it, inner class)
