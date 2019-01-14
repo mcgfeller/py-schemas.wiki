@@ -31,7 +31,7 @@ An object in _internal form_ can be dynamically validated to conform to a schema
 
 # Use Case: Static type checking
 
-An object is being statically checked to conform to its type annotation.
+An object is being statically checked (mypy) to conform to its type annotation.
 
 # Use Case: Form Generation and Validation
 
