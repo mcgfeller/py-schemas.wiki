@@ -1,12 +1,18 @@
 Some of the following Use Cases may be amenable to interoperability by defining protocols.
 
-# Use Case: Defining a schema and attaching it to an object
+# Use Case: Define a schema 
 
 ## Common solutions
 
 * Schema defined as class variables in a class
 * Schema defined as a dictionary
 * Schema defined as a Schema object
+
+# Use Case: Attache a Schema to an object 
+
+## Common solutions
+* Schema is nested in the class (as class attribute, class method returing it, inner class)
+* Schema is defined separately and assigned to a class variable
 
 # Use Case: Transform an object
 
@@ -22,6 +28,10 @@ An object can be transformed from an internal to one or more external representa
 # Use Case: Validate an object
 
 An object in _internal form_ can be dynamically validated to conform to a schema. Note: Validating an external representation is the _Transform an object_ Use Case. 
+
+# Use Case: Static type checking
+
+An object is being statically checked to conform to its type annotation.
 
 # Use Case: Form Generation and Validation
 
