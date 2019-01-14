@@ -14,6 +14,10 @@ Some of the following Use Cases may be amenable to interoperability by defining 
 * Schema is nested in the class (as class attribute, class method returing it, inner class)
 * Schema is defined separately and assigned to a class variable
 
+## Proposed Protocol
+
+* `cls.__get_schema__()` returns an object defining the Schema - an object that supports the Schema protocol.
+
 # Use Case: Transform an object
 
 An object can be transformed from an internal to one or more external representations. 
